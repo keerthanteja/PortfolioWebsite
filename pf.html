@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Keerthan Teja | Security Researcher</title>
+    <link rel="stylesheet" href="pf.css">
+</head>
+<body>
+    <canvas id="matrix"></canvas>
+    <div class="crt-overlay"></div>
+
+    <div id="access-screen">
+        <div class="access-content">
+            <div class="tech-readout">
+                <p>> LOCATION: ALBANY_NY_HUB</p>
+                <p>> STATUS: ENCRYPTED</p>
+                <p>> IDENTITY: AUTH_PENDING</p>
+            </div>
+            <h1 class="glitch-text">AUTH_REQUIRED</h1>
+            <p class="blink">PLEASE INITIALIZE BYPASS SEQUENCE...</p>
+            <button id="enter-btn" onclick="enterSystem()">[ EXECUTE_BYPASS ]</button>
+        </div>
+    </div>
+
+    <div id="main-interface" style="display: none;">
+        <nav class="side-nav">
+            <button onclick="showSection('whoami')">01_WHOAMI</button>
+            <button onclick="showSection('experience')">02_FIELD_OPS</button>
+            <button onclick="showSection('research')">03_INTEL</button>
+            <button onclick="showSection('stack')">04_STACK</button>
+        </nav>
+        
+        <main class="terminal">
+            <header>root@keerthan:~# <span id="typewriter"></span><span class="cursor">_</span></header>
+
+            <section id="whoami" class="content-node">
+                <h2>[01] BIO_DATA</h2>
+                <p>Cybersecurity professional with ~2 years of experience specializing in vulnerability assessment and threat analysis. MS in Digital Forensics and Cybersecurity (GPA: 3.5) from SUNY Albany.</p>
+            </section>
+
+            <section id="experience" class="content-node" style="display:none;">
+                <h2>[02] MISSION_LOGS</h2>
+                <div class="project-card">
+                    <h3>UAL // Malware Analyst</h3>
+                    <p>Disassembled **Locky Ransomware** using **IDA Pro** to inspect internal operations and API calls. Monitored process activities including svchost injection via **ProcMon**. Identified RSA-2048 and AES-128 encryption patterns.</p>
+                </div>
+                <div class="project-card">
+                    <h3>SICET // Security Analyst</h3>
+                    <p>Performed **Black Box Security Testing** on **Altoro Mutual**. Utilized **Burp Suite** for HTTP request interception and credential manipulation.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Gradespot IT Solutions // Cybersecurity Intern</h3>
+                    <p>Monitored network traffic using **SIEM tools like Splunk**. Conducted vulnerability scans using **Nessus and OpenVAS**.</p>
+                </div>
+            </section>
+
+            <section id="research" class="content-node" style="display:none;">
+                <h2>[03] RESEARCH_DATA</h2>
+                <div class="project-card">
+                    <h3>Quick-Impact Time Synchronization Attack</h3>
+                    <p>Researched Time Synchronization Attacks (TSAs) on NTP-based systems. Evaluated attack vectors in both GPS and NTP synchronization impacting financial and energy sectors.</p>
+                </div>
+            </section>
+
+            <section id="stack" class="content-node" style="display:none;">
+                <h2>[04] AUTHORIZED_TOOLS</h2>
+                <div class="skill-grid">
+                    <span class="hack-btn">Wireshark</span><span class="hack-btn">Metasploit</span>
+                    <span class="hack-btn">Nessus</span><span class="hack-btn">Burp Suite</span>
+                    <span class="hack-btn">IDA Pro</span><span class="hack-btn">Python</span>
+                    <span class="hack-btn">C / Java</span><span class="hack-btn">Kali Linux</span>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="pf.js"></script>
+</body>
+</html>
